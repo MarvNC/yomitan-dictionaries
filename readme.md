@@ -1975,11 +1975,6 @@ entries.
 
 ## Lao
 
-You can download Lao dictionaries described below
-[here](https://drive.proton.me/urls/MN8VFEQPEM#bRKnaefged8i).
-
-## Lao
-
 #### Lao-Lao
 
 **Maha Sila Viravongs 1960 Lao Dictionary**
@@ -1997,6 +1992,7 @@ dictionary provides both a necessary reference for earlier literature (including
 of Laos), as well as the first scholarly refernece to the dvelopment of the Lao language.
 
 You can download this dictionary [here](https://github.com/user-attachments/files/36102791/lao-lao_MahaSila_1-0-GD.zip).
+
 #### Lao-English
 
 **Lao-Eng Dictionary from the DaDaKo**
