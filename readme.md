@@ -1978,6 +1978,8 @@ entries.
 You can download Lao dictionaries described below
 [here](https://drive.proton.me/urls/MN8VFEQPEM#bRKnaefged8i).
 
+## Lao
+
 #### Lao-Lao
 
 **Maha Sila Viravongs 1960 Lao Dictionary**
@@ -1994,16 +1996,16 @@ The value of Sila 1960 continues to grow following the 1975 policy of spelling s
 dictionary provides both a necessary reference for earlier literature (including Sila's own History
 of Laos), as well as the first scholarly refernece to the dvelopment of the Lao language.
 
+You can download this dictionary [here](https://github.com/user-attachments/files/36102791/lao-lao_MahaSila_1-0-GD.zip).
 #### Lao-English
 
 **Lao-Eng Dictionary from the DaDaKo**
 
 Usable Lao-Eng dictionary from the [DaDaKo](https://dadako.narod.ru/paperpoe.htm) site.
 
-## Thai
+You can download this dictionry [here](https://github.com/user-attachments/files/36102847/lao-eng_Lao_1_0-GD.zip).
 
-You can download Thai dictionaries described below
-[here](https://drive.proton.me/urls/E4AW4RQY1C#1vVfvTgN5kBi).
+## Thai
 
 #### Thai-Thai
 
@@ -2012,6 +2014,8 @@ You can download Thai dictionaries described below
 This is a dictionary from
 [Pleang Na Nakorn](https://th.wikipedia.org/wiki/%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%87_%E0%B8%93_%E0%B8%99%E0%B8%84%E0%B8%A3),
 a Thai politician and Thai language scholar.
+
+You can download this dictionary [here](https://github.com/user-attachments/files/36102647/tha-tha_PleangNaNakorn_1_0-GD.zip).
 
 #### Thai-English
 
@@ -2023,6 +2027,8 @@ NECTEC claimed that the dictionary contained 53,000 entities but this Yomitan ve
 [obtained from the official site](https://opend-portal.nectec.or.th/dataset/lexitron-2-0), contained
 only 40,854 entities. It is a good dictionary that also came with measure word, synonyms, antonyms,
 example sentence, and sometimes provided note about loanwords/specialized field.
+
+You can download this dictionary [here](https://github.com/user-attachments/files/36102196/LEXiTRON_TH_EN_2.zip).
 
 ## English-English
 
